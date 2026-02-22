@@ -274,7 +274,7 @@ a {
   background-position: center;
   background-size: cover;
   background-image: url("../imgs/bg-1.webp");
-  transition: 0.3s;
+  transition: 0.5s;
 }
 h2 {
   font-size: 26px;
